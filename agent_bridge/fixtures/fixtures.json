@@ -1,0 +1,45 @@
+{
+  "creators": [
+    {"creatorId":"C01","name":"Mia Studio","platform":"TikTok","region":"US","language":"en","followers":42000,"avgViews":8000,"skinTone":"medium","gender":"female","hasContact":true,"email":"mia@example.com"},
+    {"creatorId":"C02","name":"Mia Lab","platform":"TikTok","region":"US","language":"en","followers":42000,"avgViews":6000,"hasContact":true,"email":" MIA@example.com "},
+    {"creatorId":"C03","name":"Studio Lee","platform":"TikTok","region":"US","language":"en","followers":54000,"avgViews":9200,"hasContact":true,"email":null},
+    {"creatorId":"C04","name":"Kai","platform":"TikTok","region":"CA","language":"fr","followers":62000,"avgViews":3000,"hasContact":false},
+    {"creatorId":"C05","name":"Sol","platform":"TikTok","region":"CA","language":"fr","followers":35000,"avgViews":5200,"hasContact":true,"email":"sol@example.org"},
+    {"creatorId":"C06","name":"Jun","platform":"YouTube","region":"JP","language":"ja","followers":73000,"avgViews":17000,"hasContact":true,"email":"jun@example.org"}
+  ],
+  "projects": [
+    {"projectId":"P01","expired":false,"queuedOrSent":["C05"]},
+    {"projectId":"P02","expired":true},
+    {"projectId":"P03","expired":false}
+  ],
+  "threads": [
+    {"threadId":"T01","confirmed":false,"deliverables":["video","post"],"negotiationItems":[120,80]},
+    {"threadId":"T02","confirmed":false,"deliverables":["video","post"],"negotiationItems":[120]},
+    {"threadId":"T03","confirmed":true,"deliverables":["video"],"negotiationItems":[95]}
+  ],
+  "screens": [
+    {"region":"US","followerMin":40000,"avgViewsMax":10000},
+    {"mode":"keyword","aiQuery":"mia"}
+  ],
+  "batches": [
+    {"projectId":"P01","creatorIds":["C01","C03","C02","C01","C05"]},
+    {"projectId":"P02","creatorIds":["C06"]}
+  ],
+  "drafts": [
+    {"threadId":"T01","intent":"counter"},
+    {"threadId":"T02"},
+    {"threadId":"T03"}
+  ],
+  "receipts": [
+    {"projectId":"P03","creatorId":"C01","status":"queued"},
+    {"projectId":"P03","creatorId":"C03","status":"skipped","reason":"no_email"},
+    {"projectId":"P03","creatorId":"C02","status":"duplicate","reason":"duplicate_email"},
+    {"projectId":"P03","creatorId":"C05","status":"failed","reason":"drain_budget_exceeded"},
+    {"projectId":"P03","creatorId":"C06"},
+    "{\"status\":",
+    {"httpStatus":429,"retryAfter":32,"body":"ignored"},
+    {"httpStatus":401,"body":"ignored"},
+    {"httpStatus":403,"body":"ignored"},
+    {"projectId":"P03","creatorId":"C06","status":"failed","reason":"empty_content"}
+  ]
+}
