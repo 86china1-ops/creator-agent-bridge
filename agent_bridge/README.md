@@ -1,6 +1,6 @@
 # agent_bridge
 
-把本地达人、项目和报价快照转换成按处理建议分组的 Markdown 报告。仅使用 Python 3.10+ 标准库，实测环境为 Windows、CPython 3.12.14。无需网络、数据库和密钥。没有发送邮件、扣费、提交报价或修改平台状态的代码。
+把本地达人、项目和报价快照转换成按处理建议分组的 Markdown 报告。仅使用 Python 3.10+ 标准库，实测环境为 Windows、CPython 3.12.10。无需网络、数据库和密钥。没有发送邮件、扣费、提交报价或修改平台状态的代码。
 
 ## 从仓库根目录运行
 
@@ -17,7 +17,7 @@ git diff --no-index -- agent_bridge/report.md replay/report.md
 git diff --no-index -- agent_bridge/errors.log replay/errors.log
 ```
 
-默认覆盖脚本旁边的 [report.md](report.md) 和 [errors.log](errors.log)，根目录为便于评阅而复制的快照。指定 `--out` 可隔离新的运行。单条出错记录后继续，进程返回 0。整份输入无法读取或 JSON 损坏时返回 2，仅写输入错误日志，旧报告不能作为本次结果。
+默认覆盖脚本旁边的 [report.md](report.md) 和 [errors.log](errors.log)，根目录为便于评阅而复制的快照。指定 `--out` 可隔离新的运行。单条出错记录后继续，进程返回 0。整份输入无法读取或 JSON 损坏时返回 2，仅写输入错误日志，旧报告不能作为本次结果。未装 git 时可用任意差异工具比对这份快照与 replay 输出，结果一致即可，日志同理。
 
 ## 样例约定
 
